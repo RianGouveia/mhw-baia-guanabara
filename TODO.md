@@ -4,9 +4,9 @@
 *Objetivo: Entender a relação entre o tamanho dos pixels dos satélites e a geometria da Baía de Guanabara antes de baixar ou processar bases completas.*
 
 - [x] **0.1 Estudo de Conceitos (Rian & Yan):** Documentar em `docs/00_conceitos_base.md` a diferença entre campo *gridded* (tamanho de pixel vs. grade de destino) e a diferença matemática/física entre interpolação simples (bicúbica/kriging) e *downscaling* via rede neural.
-- [ ] **0.2 Mapeamento de Fontes (`@bolsista1`):** Listar em `docs/01_fontes_dados.md` as resoluções espaciais e temporais nativas de MUR (0,25° e 1 km), OSTIA (0,05°), GOES-16 ABI SST e reanálises (HYCOM / GLORYS12).
-- [ ] **0.3 Levantamento In Situ (`@bolsista2`):** Mapear as estações/boias do SimCosta dentro ou na entrada da Baía de Guanabara (coordenadas, período disponível e verificar existência de sensores em profundidade ou campanhas de CTD).
-- [ ] **0.4 Revisão de Escala:** Comparar visualmente o tamanho dos pixels das fontes mapeadas frente aos ~30 km da BG para definir a resolução ideal da grade alvo (100 m a 500 m).
+- [x] **0.2 Mapeamento de Fontes (`@bolsista1`):** Listar em `docs/01_fontes_dados.md` as resoluções espaciais e temporais nativas de MUR (0,25° e 1 km), OSTIA (0,05°), GOES-16 ABI SST e reanálises (HYCOM / GLORYS12).
+- [x] **0.3 Levantamento In Situ (`@bolsista2`):** Mapear as estações/boias do SimCosta dentro ou na entrada da Baía de Guanabara (coordenadas, período disponível e verificar existência de sensores em profundidade ou campanhas de CTD).
+- [x] **0.4 Revisão de Escala:** Comparar visualmente o tamanho dos pixels das fontes mapeadas frente aos ~30 km da BG para definir a resolução ideal da grade alvo (100 m a 500 m).
 
 ---
 

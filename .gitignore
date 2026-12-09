@@ -1,0 +1,40 @@
+# Kilo Code / Ferramentas de Desenvolvimento
+.kilo/
+.vscode/
+
+# Notebooks de exploração/teste (não são código de produção)
+notebooks/
+
+# Dados (baixados via scripts na Fase 1, reproduzíveis)
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+.tox/
+.mypy_cache/
+
+# Ambiente / Segredos
+.env
+.env.*
+!.env.example
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDEs diversos
+.idea/
+*.swp
+*.swo
+
+# Artefatos de build
+dist/
+build/
+*.egg-info/
