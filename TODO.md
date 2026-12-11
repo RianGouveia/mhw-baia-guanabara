@@ -4,8 +4,8 @@
 *Objetivo: Entender a relação entre o tamanho dos pixels dos satélites e a geometria da Baía de Guanabara antes de baixar ou processar bases completas.*
 
 - [x] **0.1 Estudo de Conceitos (Rian & Yan):** Documentar em `docs/00_conceitos_base.md` a diferença entre campo *gridded* (tamanho de pixel vs. grade de destino) e a diferença matemática/física entre interpolação simples (bicúbica/kriging) e *downscaling* via rede neural.
-- [x] **0.2 Mapeamento de Fontes (`@bolsista1`):** Listar em `docs/01_fontes_dados.md` as resoluções espaciais e temporais nativas de MUR (0,25° e 1 km), OSTIA (0,05°), GOES-16 ABI SST e reanálises (HYCOM / GLORYS12).
-- [x] **0.3 Levantamento In Situ (`@bolsista2`):** Mapear as estações/boias do SimCosta dentro ou na entrada da Baía de Guanabara (coordenadas, período disponível e verificar existência de sensores em profundidade ou campanhas de CTD).
+- [x] **0.2 Mapeamento de Fontes (`Rian`):** Listar em `docs/01_fontes_dados.md` as resoluções espaciais e temporais nativas de MUR (0,25° e 1 km), OSTIA (0,05°), GOES-16 ABI SST e reanálises (HYCOM / GLORYS12).
+- [x] **0.3 Levantamento In Situ (`Rian`):** Mapear as estações/boias do SimCosta dentro ou na entrada da Baía de Guanabara (coordenadas, período disponível e verificar existência de sensores em profundidade ou campanhas de CTD).
 - [x] **0.4 Revisão de Escala:** Comparar visualmente o tamanho dos pixels das fontes mapeadas frente aos ~30 km da BG para definir a resolução ideal da grade alvo (100 m a 500 m).
 
 ---
@@ -13,7 +13,7 @@
 ## Fase 1: Engenharia de Dados e Pré-processamento (Meta: até Jan/2027)
 *Objetivo: Entregar ≥ 1 ano de dados pareados (satélite + boia) limpos e padronizados.*
 
-- [ ] **1.1 Definição da Grade:** Criar arquivo base da grade regular da BG (ex: 200 m) com máscara terra/mar.
+- [x] **1.1 Definição da Grade:** Criar arquivo base da grade regular da BG (ex: 200 m) com máscara terra/mar.
 - [ ] **1.2 Ingestão SimCosta:** Criar notebook/script para baixar, limpar (*gaps* e *outliers*) e padronizar séries temporais das boias.
 - [ ] **1.3 Ingestão Satélite:** Criar pipeline de recorte para a área da BG dos produtos selecionados na Fase 0.
 - [ ] **1.4 Climatologia e SSTA:** Calcular a climatologia de referência e gerar os campos de anomalia (SSTA) em formato NetCDF.
